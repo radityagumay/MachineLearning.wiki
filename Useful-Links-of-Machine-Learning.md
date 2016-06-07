@@ -6,5 +6,6 @@ Welcome to the Machine Learning wiki!
 <li><a href="http://www.pyimagesearch.com/2014/09/22/getting-started-deep-learning-python">Deep Learning using python</a></li>
 <li><a href="https://jeremykun.com/2012/12/09/neural-networks-and-backpropagation/">Neural Network and Backpropagation</a></li>
 <li><a href="http://ufldl.stanford.edu/wiki/index.php/Backpropagation_Algorithm">Backpropagation Algorithm</a></li>
+<li><a href="https://github.com/Lab41/sunny-side-up/wiki/Learning-Resources-for-NLP,-Sentiment-Analysis,-and-Deep-Learning#tutorials">Learning Resource for NLP, Sentiment Analysis, and Deep Learning</a></li>
 </ul>
 
