@@ -8,5 +8,7 @@ Welcome to the Machine Learning wiki!
 <li><a href="http://ufldl.stanford.edu/wiki/index.php/Backpropagation_Algorithm">Backpropagation Algorithm</a></li>
 <li><a href="https://github.com/Lab41/sunny-side-up/wiki/Learning-Resources-for-NLP,-Sentiment-Analysis,-and-Deep-Learning#tutorials">Learning Resource for NLP, Sentiment Analysis, and Deep Learning</a></li>
 <li><a href="https://github.com/boyangzhang">Artificial Intelligence</a></li>
+<li><a href="http://www.nltk.org/book/">Natural Language Processing with Python</a></li>
+
 </ul>
 
