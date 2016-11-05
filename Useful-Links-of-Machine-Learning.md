@@ -11,5 +11,7 @@ Welcome to the Machine Learning wiki!
 <li><a href="http://www.nltk.org/book/">Natural Language Processing with Python</a></li>
 <li><a href="http://www.saedsayad.com/naive_bayesian.htm">Naive Bayes 1</a></li>
 <li><a href="http://scikit-learn.org/stable/modules/naive_bayes.html">Naive Bayes 2</a></li>
+<li><a href="https://mail.python.org/pipermail/image-sig/2010-January/006062.html">PIL how to display multiple images side by side</a></li>
+<li><a href="http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_objdetect/py_face_detection/py_face_detection.html">Face Detection using Haar Cascades</a></li>
 </ul>
 
