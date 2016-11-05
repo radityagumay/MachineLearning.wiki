@@ -13,5 +13,6 @@ Welcome to the Machine Learning wiki!
 <li><a href="http://scikit-learn.org/stable/modules/naive_bayes.html">Naive Bayes 2</a></li>
 <li><a href="https://mail.python.org/pipermail/image-sig/2010-January/006062.html">PIL how to display multiple images side by side</a></li>
 <li><a href="http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_objdetect/py_face_detection/py_face_detection.html">Face Detection using Haar Cascades</a></li>
+<li><a href="https://realpython.com/blog/python/face-recognition-with-python/">Face Recognition With Python, in Under 25 Lines of Code</a></li>
 </ul>
 
