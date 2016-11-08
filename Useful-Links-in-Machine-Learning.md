@@ -16,6 +16,7 @@ Welcome to the Machine Learning wiki!
 <li><a href="https://realpython.com/blog/python/face-recognition-with-python/">Face Recognition With Python, in Under 25 Lines of Code</a></li>
 <li><a href="https://code.nasa.gov/#/">code nasa</a></li>
 <li><a href="http://docs.opencv.org/3.1.0/d7/d8b/tutorial_py_face_detection.html">Haar face detection</a></li>
+<li><a href="https://facedetection.com/algorithms/">Face Detection Algorithm</a></li>
 </ul>
 
 <h1>Github user</h1>
