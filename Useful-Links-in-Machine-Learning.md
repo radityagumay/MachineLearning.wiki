@@ -17,6 +17,7 @@ Welcome to the Machine Learning wiki!
 <li><a href="https://code.nasa.gov/#/">code nasa</a></li>
 <li><a href="http://docs.opencv.org/3.1.0/d7/d8b/tutorial_py_face_detection.html">Haar face detection</a></li>
 <li><a href="https://facedetection.com/algorithms/">Face Detection Algorithm</a></li>
+<li><a href="http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html">Feature Detection and Description</a></li>
 </ul>
 
 <h1>Github user</h1>
