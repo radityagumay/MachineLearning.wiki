@@ -23,5 +23,6 @@ Welcome to the Machine Learning wiki!
 <h1>Github user</h1>
 <ul>
 <li><a href="https://github.com/fheisler">fheisler</a></li>
+<li><a href="http://opencvpython.blogspot.co.id/">OpenCV Python</a></li>
 </ul>
 
