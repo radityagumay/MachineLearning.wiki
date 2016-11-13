@@ -18,6 +18,11 @@ Welcome to the Machine Learning wiki!
 <li><a href="http://docs.opencv.org/3.1.0/d7/d8b/tutorial_py_face_detection.html">Haar face detection</a></li>
 <li><a href="https://facedetection.com/algorithms/">Face Detection Algorithm</a></li>
 <li><a href="http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html">Feature Detection and Description</a></li>
+<li><a href="http://opencv24-python-tutorials.readthedocs.io/en/stable/py_tutorials/py_feature2d/py_feature_homography/py_feature_homography.html">K-D Tree</a></li>
+<li><a href="http://stackoverflow.com/questions/1500498/how-to-use-sift-algorithm-to-compute-how-similiar-two-images-are">How to compute similar image</a></li>
+<li><a href="http://docs.opencv.org/trunk/dc/dc3/tutorial_py_matcher.html">Feature matching</a></li>
+<li><a href="http://stackoverflow.com/questions/30716610/how-to-get-pixel-coordinates-from-feature-matching-in-opencv-python">K-D Tree</a>How to get pixel cooridinate</li>
+<li><a href="http://stackoverflow.com/questions/20259025/module-object-has-no-attribute-drawmatches-opencv-python/26227854#26227854">Module Object has no attribute drawmatches</a></li>
 </ul>
 
 <h1>Github user</h1>
