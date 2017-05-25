@@ -1,24 +1,24 @@
 <h1>Article</h1>
 <ul>
-<li><a href="https://code.google.com/p/android-market-api/wiki/HowToGetAppComments</a></li>
+<li><a href="https://code.google.com/p/android-market-api/wiki/HowToGetAppComments"></a></li>
 </ul>
 <ul>
 <li><a href="https://github.com/radityagumay/crawler4j</a></li>
 </ul>
 <ul>
-<li><a href="http://www.netinstructions.com/how-to-make-a-simple-web-crawler-in-java/</a></li>
+<li><a href="http://www.netinstructions.com/how-to-make-a-simple-web-crawler-in-java/"></a></li>
 </ul>
 <ul>
-<li><a href="http://www.programcreek.com/2012/12/how-to-make-a-web-crawler-using-java/</a></li>
+<li><a href="http://www.programcreek.com/2012/12/how-to-make-a-web-crawler-using-java/"></a></li>
 </ul>
 <ul>
-<li><a href="https://www.quora.com/What-are-the-best-supervised-learning-algorithms-for-sentiment-analysis-in-text</a></li>
+<li><a href="https://www.quora.com/What-are-the-best-supervised-learning-algorithms-for-sentiment-analysis-in-text"></a></li>
 </ul>
 <ul>
-<li><a href="http://www.gioviz.com/2013/05/how-to-sentiment-analysis-of-tweets.html</a></li>
+<li><a href="http://www.gioviz.com/2013/05/how-to-sentiment-analysis-of-tweets.html"></a></li>
 </ul>
 <ul>
-<li><a href="http://rahular.com/twitter-sentiment-analysis/</a></li>
+<li><a href="http://rahular.com/twitter-sentiment-analysis/"></a></li>
 </ul>
 
 // Deep Learning
